@@ -24,9 +24,9 @@ jobs:
 
       - name: Generate PDF document
         run: |
-          lualatex --jobname="EN - Maciej Hałas - CV" cv.tex
+          lualatex --jobname="EN-Maciej_Halas-CV" cv.tex
 
       - uses: actions/upload-artifact@v6
         with:
           name: CV
-          path: ./EN - Maciej Hałas - CV.pdf
+          path: ./EN-Maciej_Halas-CV.pdf
